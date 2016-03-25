@@ -10,6 +10,8 @@
 - [Ruby for Newbies](http://code.tutsplus.com/series/ruby-for-newbies--net-18166)
 - [Learn Ruby the Hard Way](http://learnrubythehardway.org/)
 - [TestFirst Ruby](http://testfirst.org/learn_ruby)
+- [CodeWars](http://www.codewars.com/?language=ruby)
+- [CoderByte challenges](https://coderbyte.com/course/easy-ruby)
 
 ## Learn Ruby on Rails
 - [Rails - Official Site](http://rubyonrails.org/)
@@ -24,5 +26,7 @@
 
 
 ## Local Communities (mostly London-based)
+- [LRUG](http://lrug.org/)
 - [RailsGirls](http://railsgirls.com/)
-- 
+- [CodeFirst:Girls](http://www.codefirstgirls.org.uk/)
+- [Women Hack for Non-Profits](http://www.womenhackfornonprofits.com)
