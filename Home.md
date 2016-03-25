@@ -3,16 +3,24 @@
 ## Learn Ruby
 - [Ruby - Official Site](https://www.ruby-lang.org/en/)
 - [Try Ruby](http://tryruby.org/)
+- [Codecademy - Ruby](https://www.codecademy.com/learn/ruby)
 - [Why's Poignant Guide to Ruby](http://poignant.guide/book/)
 - [Ruby Koans](http://rubykoans.com/)
+- [RubyMonk](http://rubymonk.com/)
+- [Ruby for Newbies](http://code.tutsplus.com/series/ruby-for-newbies--net-18166)
+- [Learn Ruby the Hard Way](http://learnrubythehardway.org/)
+- [TestFirst Ruby](http://testfirst.org/learn_ruby)
 
 ## Learn Ruby on Rails
+- [Rails - Official Site](http://rubyonrails.org/)
+- [InstallRails](http://installrails.com/)
+- [Codecademy - Rails](https://www.codecademy.com/learn/learn-rails)
+- [Learneroo](https://www.learneroo.com/modules/3/nodes/608)
+- [Rails for Zombies](http://www.railsforzombies.com)
 - [RailsCasts](http://railscasts.com/)
-- []()
-- []()
-- []()
-
-## Learn full stack web development
+- [RailsBridge](http://railsbridge.org/)
+- [Devwalks - Build an Instagram clone, covers BDD too](https://www.devwalks.com/)
+- [Mackenzie Child - 12x12 challenge](https://mackenziechild.me/12-in-12/)
 
 
 ## Local Communities (mostly London-based)
