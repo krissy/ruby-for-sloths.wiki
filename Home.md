@@ -24,6 +24,9 @@
 - [Devwalks - Build an Instagram clone, covers BDD too](https://www.devwalks.com/)
 - [Mackenzie Child - 12x12 challenge](https://mackenziechild.me/12-in-12/)
 
+## General Dev Courses/Support
+- [Odin free courses](http://www.theodinproject.com/courses?ref=home)
+- [Code Newbie](http://www.codenewbie.org/)
 
 ## Local Communities (mostly London-based)
 - [LRUG](http://lrug.org/)
