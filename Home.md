@@ -31,5 +31,6 @@
 ## Local Communities (mostly London-based)
 - [LRUG](http://lrug.org/)
 - [RailsGirls](http://railsgirls.com/)
+- [CodeBar](http://codebar.io)
 - [CodeFirst:Girls](http://www.codefirstgirls.org.uk/)
 - [Women Hack for Non-Profits](http://www.womenhackfornonprofits.com)
