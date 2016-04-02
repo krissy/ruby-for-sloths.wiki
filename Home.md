@@ -16,6 +16,7 @@
 ## Learn Ruby on Rails
 - [Rails - Official Site](http://rubyonrails.org/)
 - [InstallRails](http://installrails.com/)
+- [Rails Tutorial](https://www.railstutorial.org/)
 - [Codecademy - Rails](https://www.codecademy.com/learn/learn-rails)
 - [Learneroo](https://www.learneroo.com/modules/3/nodes/608)
 - [Rails for Zombies](http://www.railsforzombies.com)
