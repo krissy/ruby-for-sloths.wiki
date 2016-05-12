@@ -1,4 +1,6 @@
-# Ruby For Sloths Wiki: Links to continue your code-ventures!
+# Continue your code-ventures!
+
+A personally curated list of online resources, London-based courses and meetup groups to assist your Ruby and general Tech journey. (Feel free to update)
 
 ## Learn Ruby
 - [Ruby - Official Site](https://www.ruby-lang.org/en/)
@@ -30,7 +32,7 @@
 - [Code Newbie](http://www.codenewbie.org/)
 - [Codecademy](http://www.codecademy.com/)
 
-## General Local Courses/Workshops
+## General Local Courses/Workshops (mostly London-based)
 - [CodeBar](http://codebar.io)
 - [CodeFirst:Girls](http://www.codefirstgirls.org.uk/)
 - [Makers Academy](http://www.makersacademy.com/)
