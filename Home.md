@@ -31,20 +31,26 @@
 - [Codecademy](http://www.codecademy.com/)
 
 ## General Local Courses/Workshops
-- [Makers Academy](http://www.makersacademy.com/)
-- [General Assembly LDN](https://generalassemb.ly/london)
 - [CodeBar](http://codebar.io)
 - [CodeFirst:Girls](http://www.codefirstgirls.org.uk/)
+- [Makers Academy](http://www.makersacademy.com/)
+- [General Assembly LDN](https://generalassemb.ly/london)
 - [The Iron Yard LDN](http://www.meetup.com/The-Iron-Yard-London/)
 - [Codecademy LDN](http://www.meetup.com/Codecademy-London/)
 - [Decoded](https://decoded.com/en-gb)
 
-## Local Tech Communities (mostly London-based and diversity-focussed)
+## Local Tech Communities (mostly London-based)
+
+### For all humans
 - [LRUG](http://lrug.org/)
-- [RailsGirls](http://railsgirls.com/)
-- [Women Hack for Non-Profits](http://www.womenhackfornonprofits.com)
 - [EmpowerHack (for refugee women & girls)](http://www.empowerhack.com)
 - [Chayn](http://chayn.co/) 
+- [London JS](http://www.meetup.com/London-Javascript/)
+- [Meteor London](http://www.meetup.com/Meteor-London/)
+
+### Women in Tech
+- [RailsGirls](http://railsgirls.com/)
+- [Women Hack for Non-Profits](http://www.womenhackfornonprofits.com)
 - [Women Who Code LDN](https://www.womenwhocode.com/london)
 - [DjangoGirls](https://djangogirls.org/)
 - [Ladies of Code LDN](http://www.meetup.com/Ladies-of-Code-UK/)
@@ -52,5 +58,5 @@
 - [COED:CODE](http://www.meetup.com/Coed-Code/)
 - [Node Girls LDN](https://twitter.com/nodegirls_ldn)
 - [STEMettes](http://stemettes.org/about-us)
-- [London JS](http://www.meetup.com/London-Javascript/)
-- [Meteor London](http://www.meetup.com/Meteor-London/)
+- [Geek Girl Meetup](http://www.geekgirlmeetup.co.uk/)
+- [Girls in Tech UK](https://girlsintechuk.com/)
